@@ -3,171 +3,286 @@
 
 ### Track your food. Build your habits. Level up.
 
-![Version](https://img.shields.io/badge/Version-0.1.0-blue)
-![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
-![Platform](https://img.shields.io/badge/Platform-PWA-purple)
-![Hosting](https://img.shields.io/badge/Hosting-GitHub_Pages-black)
+---
 
-## 🚀 Launch Application
+## 🚀 Launch NutriQuest
 
-**[Open NutriQuest](https://alarashi94.github.io/nutriquest/)**
+[**Open NutriQuest**](https://alarashi94.github.io/nutriquest/)
 
-Available on desktop, Android and iOS through a modern web browser.
+A personal nutrition tracking application designed for mobile, desktop and everyday use.
+
+Install it on your phone and use it like a native application. No app store, subscription or user account required.
 
 ## 🎯 About the Project
 
-NutriQuest is a personal, mobile-first nutrition tracking application designed to support sustainable fat loss while preserving muscle mass.
+NutriQuest is a personal, mobile-first nutrition tracking application designed to support sustainable fat loss while helping preserve muscle mass.
 
-Originally developed from a personalized Excel nutrition tracker, NutriQuest combines accurate nutritional tracking, personalized daily targets and RPG-inspired gamification to make everyday food tracking easier and more enjoyable.
+Originally developed from a personalized Excel nutrition tracker, the project has evolved into a Progressive Web App (PWA) combining nutrition tracking, personalized food management, weight progress and RPG-inspired gamification.
 
-## ✨ Current Features
+The application focuses on making everyday food tracking simple, accurate and enjoyable.
 
-- Daily calorie and macronutrient tracking
-- Separate workout-day and rest-day nutrition profiles
-- Personalized food database
-- Excel food database import
-- Product photography and nutrition label storage
-- Barcode scanning and Open Food Facts integration
-- Full-package, serving and gram-based calculations
-- Ready meals and custom recipes
-- Favorite and recently consumed products
-- Daily food diary and historical records
-- Weight tracking and progress visualization
-- Experience points, levels and achievements
-- Tracking streaks and rewards
-- Dark and light modes
-- Offline functionality
-- Local data storage
-- Backup and restore
+**The philosophy:**
 
-## 🎮 Gamification
+- Photograph once.
+- Save once.
+- Log with one tap.
+- Calculate automatically.
+- Make progress enjoyable.
 
-NutriQuest makes nutrition tracking more engaging through:
+NutriQuest is developed exclusively for personal use.
 
-- Experience points (XP)
-- Player levels and ranks
-- Achievement collections
-- Daily tracking streaks
-- Personal milestones
-- Motivational messages
-- Unlockable cosmetic rewards
+## ✨ Features
 
-The objective is to reward consistency and sustainable habits, not restrictive eating or perfection.
+### 🥗 Daily Nutrition Tracking
 
-## 🍎 Personal Food Library
+- Daily calorie and macronutrient tracking.
+- Separate workout-day and rest-day nutrition profiles.
+- Personalized daily nutrition targets.
+- Energy and macronutrient progress visualization.
+- Sugar tracking and nutritional indicators.
+- Daily food diary.
+- Historical nutrition records.
+- Quick food logging.
+- Copy meals from previous days.
 
-Create your own collection of supermarket products from Lidl, Netto, Aldi, REWE and other retailers.
+### 🍎 Personal Food Library
 
-Products can include:
+Build your own collection of supermarket products from Lidl, Netto, Aldi, REWE, EDEKA and other retailers.
 
-- Product photographs
-- Nutrition label photographs
-- Nutritional values
-- Package sizes
-- Custom portions
-- Barcodes
-- Supermarket and brand information
+- Create and edit food products.
+- Product photographs and nutrition label images.
+- Barcode identification.
+- Open Food Facts integration.
+- Brand and retailer information.
+- Product categories and suggestions.
+- Nutritional information and package sizes.
+- Duplicate product detection and merging.
+- Archive and restore products.
+- Permanently delete products.
+- Plausibility checks for nutritional values.
 
-Log a complete package, individual serving or custom quantity without manually calculating nutritional values.
+### ⚖️ Intelligent Portion Management
 
-## 🧠 Development Roadmap
+NutriQuest supports different ways of measuring and consuming food.
+
+- Gram-based quantities.
+- Millilitre-based quantities.
+- Custom product portions.
+- Default portions.
+- One-tap portion logging.
+- Half, single and double portions.
+- Full-package calculations.
+- Ready meals and saved meal combinations.
+- Homemade recipes.
+
+Nutritional values are calculated automatically based on the selected quantity and the product's nutritional reference.
+
+### 📸 Product Photography
+
+Keep visual records of your personal food collection.
+
+- Front packaging photographs.
+- Nutrition label photographs.
+- Automatic image resizing and compression.
+- Optimized thumbnails.
+- Full-screen image viewer.
+- Pinch-to-zoom support.
+- Locally stored product photographs.
+
+### 📷 Barcode Scanning
+
+Scan product barcodes using your device camera.
+
+- Browser-based barcode detection.
+- Open Food Facts product lookup.
+- Automatic product information retrieval where available.
+- Suggested food categories.
+- Duplicate detection.
+- Product information review before saving.
+
+### 📊 Weight and Progress Tracking
+
+- Personal weight history.
+- Progress charts.
+- Nutrition history.
+- Workout-day and rest-day target snapshots.
+- Personal journey overview.
+
+### 🎮 Gamification and Achievements
+
+Make consistency enjoyable through RPG-inspired progression.
+
+- Experience points (XP).
+- Player levels and progression.
+- Achievement collections.
+- Daily tracking streaks.
+- Personal milestones.
+- Motivational rewards.
+- Unlockable cosmetic rewards.
+
+Achievements reward consistency and sustainable habits, never eating less or restrictive behaviour.
+
+### 🎨 User Experience
+
+- Modern mobile-first interface.
+- Dark and light themes.
+- Responsive desktop and mobile layouts.
+- Offline functionality.
+- Improved Android back navigation.
+- Streamlined food-adding workflow.
+- Local data storage.
+- Backup and restore.
+- Backup reminders.
+
+## 🧠 Development Status
 
 ### Version 0.1 — Foundation
 
 - [x] Mobile-first application
-- [x] Nutrition tracking
+- [x] Daily nutrition tracking
 - [x] Personal food database
-- [x] Excel import
-- [x] Product images
+- [x] Excel workbook import
+- [x] Product photography
 - [x] Barcode scanning
 - [x] Weight history
 - [x] Basic gamification
 - [x] PWA support
 - [x] GitHub Pages deployment
+- [x] Backup and restore
 
-### Version 0.2 — Smart Nutrition
+### Version 0.2 — Food Experience
 
-- [ ] German nutrition label OCR
-- [ ] Automatic nutrition requirements calculator
-- [ ] Adaptive nutrition target recommendations
-- [ ] Automated 14-day nutrition reviews
-- [ ] Enhanced progress analytics
-- [ ] Contextual motivational messages
-- [ ] Improved achievement animations
-- [ ] Additional achievements and rewards
-- [ ] Enhanced mobile experience
+- [x] Improved mobile navigation
+- [x] Streamlined food-adding workflow
+- [x] Product deletion and archiving
+- [x] Product photo viewer and zoom
+- [x] Automatic image optimization
+- [x] Improved portion management
+- [x] Category suggestions
+- [x] Barcode lookup improvements
+- [x] Duplicate detection and merging
+- [x] Improved backup experience
 
-### Version 0.3 — Connected Experience
+### Future Development
 
-- [ ] Secure user authentication
-- [ ] Central PostgreSQL database
-- [ ] Cross-device synchronization
-- [ ] Server-side image storage
-- [ ] Docker deployment
-- [ ] Self-hosted Linux environment
-- [ ] Automated backups
+NutriQuest remains under active development. Future improvements will be determined through personal use, testing and identified needs.
+
+No features or release dates are committed for future versions.
 
 ## 🛠️ Technology Stack
 
 | Component | Technology |
 |---|---|
 | Frontend | Preact |
-| Build System | Vite |
-| Local Database | IndexedDB |
+| Build system | Vite |
+| Local database | IndexedDB |
+| Database library | idb |
 | Application | Progressive Web App |
-| Offline Support | Service Worker / Workbox |
-| Product Database API | Open Food Facts |
+| Offline support | Service Worker / Workbox |
+| Excel import | read-excel-file |
+| Barcode detection | Browser BarcodeDetector |
+| Product database | Open Food Facts API |
 | Hosting | GitHub Pages |
+| Testing | Vitest |
 
 ## 📱 Installation
 
 ### Android
 
-1. Open NutriQuest in Google Chrome.
-2. Open the browser menu.
-3. Select "Add to Home screen".
-4. Install the application if prompted.
+1. Open NutriQuest using Google Chrome.
+2. Visit [NutriQuest](https://alarashi94.github.io/nutriquest/).
+3. Open the browser menu.
+4. Select **Add to Home screen** or **Install app**.
+5. Confirm the installation.
 
 ### iOS
 
-1. Open NutriQuest in Safari.
+1. Open NutriQuest using Safari.
 2. Tap the Share button.
-3. Select "Add to Home Screen".
+3. Select **Add to Home Screen**.
 
-No app store download is required.
+### Desktop
 
-## 🔒 Privacy and Data
+Open the application through your browser. The development version can also be started locally using Vite.
 
-The current version stores personal nutrition records locally on the user's device.
+## 🔒 Privacy and Data Ownership
 
-- No account is currently required.
+NutriQuest is designed around local-first data storage.
+
+- No user account is required.
 - No central database is currently used.
-- Nutrition history is not automatically synchronized.
-- Users can export and restore their own backups.
-- External product lookup requests may use Open Food Facts.
+- Food products, diary entries, weight records and photographs are stored locally using IndexedDB.
+- No automatic cross-device synchronization.
+- Personal data is not uploaded to GitHub.
+- Backups can be exported and restored manually.
+- External product lookups use Open Food Facts.
 
-Regular backups are recommended.
+**Important:** Clearing browser site data or uninstalling the application can remove locally stored information. Regular backups are strongly recommended.
 
-## 📦 Repository
+## 💾 Backup and Recovery
 
-This repository contains the production build of NutriQuest, deployed through GitHub Pages.
+NutriQuest includes a backup and restore mechanism.
 
-The development source code is maintained separately.
+Users can export their application data and restore it when needed.
+
+Regular backups are particularly important before browser resets, device changes or major application updates.
+
+## 📦 Repository Structure
+
+The project separates its development source from its production deployment.
+
+- **Source code:** Application components, database logic, calculations, tests and build configuration.
+- **Production build:** Compiled files published through GitHub Pages.
+- **PC test package:** A local Windows testing package.
+
+The production website is deployed from the repository root.
+
+## 👨‍💻 Development
+
+Clone the development source and install dependencies:
+
+```bash
+npm install
+```
+
+Start the local development server:
+
+```bash
+npm run dev
+```
+
+Run the test suite:
+
+```bash
+npm test
+```
+
+Build the production application:
+
+```bash
+npm run build
+```
+
+The production files are generated in the `dist/` directory.
 
 ## ⚠️ Disclaimer
 
 NutriQuest is a personal nutrition tracking tool and does not provide medical advice.
 
-Nutrition calculations are estimates. Weight changes alone do not establish changes in body fat or muscle mass.
+Nutritional calculations and weight trends are estimates. Individual results may vary.
 
-## 👨‍💻 Project Status
-
-NutriQuest is under active development as an independent personal software project.
+The application is intended to support informed personal nutrition tracking and sustainable habits.
 
 ---
 
+## 🛡️ Project Identity
+
 **NUTRIQUEST**
 
-*Photograph once. Save once. Log with one tap.*
+*Your personal nutrition adventure.*
 
-*Every journey begins with a single step.*
+**Track your food. Build your habits. Level up.**
+
+Developed as an independent personal software project.
+
+**Version 0.2.0 — Active Development**
