@@ -1,7 +1,14 @@
 
+
 # 🛡️ NutriQuest
 
 ### Track your food. Build your habits. Level up.
+
+![Version](https://img.shields.io/badge/Version-0.2.0-blue)
+![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)
+![Platform](https://img.shields.io/badge/Platform-PWA-purple)
+![Hosting](https://img.shields.io/badge/Hosting-GitHub_Pages-black)
+![Storage](https://img.shields.io/badge/Storage-IndexedDB-orange)
 
 ---
 
@@ -12,6 +19,7 @@
 A personal nutrition tracking application designed for mobile, desktop and everyday use.
 
 Install it on your phone and use it like a native application. No app store, subscription or user account required.
+
 
 ## 🎯 About the Project
 
